@@ -1,6 +1,6 @@
 # Modular Render Documentation
 
-Welcome to the documentation for **Modular Render** (`v1.6.0`) — an open-source, cross-platform 3D animation and rendering studio built around a **Node Graph + Timeline Hybrid** workflow.
+Welcome to the documentation for **Modular Render** (`v1.8.0`) — an open-source, cross-platform 3D animation and rendering studio built around a **Node Graph + Timeline Hybrid** workflow.
 
 Create scenes, chain modular animations, direct cameras, simulate deterministic physics, and render video or 3D exports — all without writing code.
 
@@ -18,6 +18,8 @@ Create scenes, chain modular animations, direct cameras, simulate deterministic 
 | Tune Lookbooks, lights, HDRIs, `.cube` LUTs, Post-FX, and `.gdshader` effects | [Lookbooks, Lighting, Color & Shaders](lighting-lookbooks-and-shaders) |
 | Render videos, Blender Cycles, 3D scene exports, batch queues, or CLI jobs | [Exporting, CLI Rendering & Packaging](export-and-packaging) |
 | Look up shortcuts, preferences, localization, and config paths | [Keyboard Shortcuts & Settings](shortcuts-and-settings) |
+| Install, review, trust, or author custom plugins and extensions | [Plugins & Extensions](plugins-and-extensions) |
+| Connect AI agents or scripts via the MCP server & CLI (`ModularRender.Mcp`) | [AI Toolkit & MCP Server](ai-toolkit-and-mcp) |
 | Fix common problems or check licensing and compatibility answers | [Troubleshooting & FAQ](troubleshooting-and-faq) |
 
 ---
@@ -36,7 +38,7 @@ Modular Render lets you author once and choose the output quality that fits your
 
 - [Project README & Build Instructions](https://github.com/auzne/modular-render/blob/master/README.md) — Tech stack, repository layout, and compiling from source.
 - [Changelog](https://github.com/auzne/modular-render/blob/master/CHANGELOG.md) — Full release history (Keep a Changelog 1.1.0).
-- [Roadmap & Backlog](https://github.com/auzne/modular-render/blob/master/.memory-bank/roadmap.md) — Completed phases (`v0.1.0`–`v1.6.0`) and upcoming ideas.
+- [Roadmap & Backlog](https://github.com/auzne/modular-render/blob/master/.memory-bank/roadmap.md) — Completed phases (`v0.1.0`–`v1.8.0`) and upcoming ideas.
 - [System Architecture Notes](https://github.com/auzne/modular-render/blob/master/.memory-bank/systemPatterns.md) — Technical overview of `ModularRender.Core` and `ModularRender.App`.
 - [Animation Data Schema](https://github.com/auzne/modular-render/blob/master/.memory-bank/animation-system.md) — Detailed technical field specification for `ModularAnimation`.
 - [Source License (GPL-3.0)](https://github.com/auzne/modular-render/blob/master/LICENSE) & [Built-In Assets License (CC0 1.0)](https://github.com/auzne/modular-render/blob/master/ASSETS_LICENSE.md).

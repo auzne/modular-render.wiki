@@ -15,6 +15,8 @@
 #### Output & Reference
 - [Exporting, CLI & Packaging](export-and-packaging)
 - [Shortcuts & Settings](shortcuts-and-settings)
+- [Plugins & Extensions](plugins-and-extensions)
+- [AI Toolkit & MCP Server](ai-toolkit-and-mcp)
 - [Troubleshooting & FAQ](troubleshooting-and-faq)
 
 #### Repository
